@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "socialyfy": {
+      "type": "streamable-http",
+      "url": "https://console.socialyfy.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SOCIALYFY_API_KEY}"
+      }
+    }
+  }
+}

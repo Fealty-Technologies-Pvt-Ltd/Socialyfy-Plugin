@@ -1,0 +1,14 @@
+{
+  "name": "socialyfy",
+  "owner": {
+    "name": "Socialyfy",
+    "url": "https://socialyfy.com"
+  },
+  "plugins": [
+    {
+      "name": "socialyfy",
+      "source": "./",
+      "description": "Social media from your AI app: connect Instagram, Facebook, Threads, X and LinkedIn accounts, then draft, publish, schedule and measure posts, answer comments, run comment automations and weekly recaps. Needs a Socialyfy Console API key."
+    }
+  ]
+}

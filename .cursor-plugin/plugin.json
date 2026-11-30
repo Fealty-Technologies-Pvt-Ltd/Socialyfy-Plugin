@@ -1,0 +1,24 @@
+{
+  "name": "socialyfy",
+  "version": "0.3.0",
+  "description": "Social media from your AI app: connect Instagram, Facebook, Threads, X and LinkedIn accounts, then draft, publish, schedule and measure posts, answer comments, run comment automations and weekly recaps. Needs a Socialyfy Console API key.",
+  "author": {
+    "name": "Socialyfy"
+  },
+  "homepage": "https://socialyfy.com/console/docs/",
+  "keywords": [
+    "agents",
+    "analytics",
+    "comments",
+    "facebook",
+    "instagram",
+    "linkedin",
+    "mcp",
+    "publishing",
+    "scheduling",
+    "social media",
+    "threads",
+    "x"
+  ],
+  "repository": "https://github.com/Fealty-Technologies-Pvt-Ltd/Socialyfy-Plugin"
+}

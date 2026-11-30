@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.socialyfy/socialyfy",
+  "title": "Socialyfy",
+  "description": "Connect, post, schedule and measure on Instagram, Facebook, Threads, X and LinkedIn.",
+  "version": "0.3.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://console.socialyfy.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "A Socialyfy Console API key, as `Bearer sfk_…`.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/Fealty-Technologies-Pvt-Ltd/Socialyfy-Plugin",
+    "source": "github"
+  },
+  "websiteUrl": "https://console.socialyfy.com"
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "socialyfy": {
+      "type": "http",
+      "url": "https://console.socialyfy.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SOCIALYFY_API_KEY}"
+      }
+    }
+  }
+}
