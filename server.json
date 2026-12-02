@@ -11,8 +11,8 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "A Socialyfy Console API key, as `Bearer sfk_…`.",
-          "isRequired": true,
+          "description": "Optional. A Socialyfy Console API key, as `Bearer sfk_…`, for apps that cannot sign in through the browser.",
+          "isRequired": false,
           "isSecret": true
         }
       ]
