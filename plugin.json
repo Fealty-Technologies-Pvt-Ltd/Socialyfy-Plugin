@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "socialyfy",
   "version": "0.3.0",
-  "description": "Social media from your AI app: connect Instagram, Facebook, Threads, X and LinkedIn accounts, then draft, publish, schedule and measure posts, answer comments, run comment automations and weekly recaps. Needs a Socialyfy Console API key.",
+  "description": "Social media from your AI app: connect Instagram, Facebook, Threads, X and LinkedIn accounts, then draft, publish, schedule and measure posts, answer comments, run comment automations and weekly recaps. Sign in with your Socialyfy account.",
   "author": {
     "name": "Socialyfy",
     "url": "https://socialyfy.com"

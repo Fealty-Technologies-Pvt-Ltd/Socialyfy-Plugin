@@ -3,10 +3,7 @@
   "mcpServers": {
     "socialyfy": {
       "type": "streamable-http",
-      "url": "https://console.socialyfy.com/mcp",
-      "headers": {
-        "Authorization": "Bearer ${SOCIALYFY_API_KEY}"
-      }
+      "url": "https://console.socialyfy.com/mcp"
     }
   }
 }

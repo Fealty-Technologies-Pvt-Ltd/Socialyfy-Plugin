@@ -17,17 +17,11 @@ plugin files for each app, one skill and a few commands.
 ## Before you start
 
 1. Create a free account at [console.socialyfy.com](https://console.socialyfy.com).
-2. Apps that sign in through the browser (claude.ai, ChatGPT) need nothing more.
-   Every other app needs an **API key**: create one under **API keys** in the
-   Console and put it in your environment:
-
-```bash
-export SOCIALYFY_API_KEY=sfk_…        # macOS / Linux
-setx SOCIALYFY_API_KEY sfk_…          # Windows (open a new terminal after)
-```
-
-The files here only read the key from `SOCIALYFY_API_KEY`. None of them
-contains a key.
+2. Claude Code, Cursor, Codex, Gemini CLI, claude.ai and ChatGPT sign you in
+   through the browser the first time you use Socialyfy: nothing to set up.
+   Apps that cannot sign in take an **API key** in a header instead: create one
+   under **API keys** in the Console (examples below). Never put a key in a
+   file you share.
 
 ## Install
 
@@ -57,8 +51,16 @@ Settings → MCP:
 
 ### Codex
 
+Plugin (server + skill), from this repository's marketplace (`.agents/plugins/marketplace.json`):
+
 ```bash
-codex mcp add socialyfy --url https://console.socialyfy.com/mcp --bearer-token-env-var SOCIALYFY_API_KEY
+codex plugin marketplace add Fealty-Technologies-Pvt-Ltd/Socialyfy-Plugin
+```
+
+Or the server alone:
+
+```bash
+codex mcp add socialyfy --url https://console.socialyfy.com/mcp
 ```
 
 ### Gemini CLI (extension: server + skill)

@@ -1,0 +1,16 @@
+{
+  "name": "socialyfy",
+  "interface": {
+    "displayName": "Socialyfy"
+  },
+  "plugins": [
+    {
+      "name": "socialyfy",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
