@@ -46,7 +46,7 @@ Settings → MCP:
 
 ```json
 { "mcpServers": { "socialyfy": { "url": "https://console.socialyfy.com/mcp",
-  "headers": { "Authorization": "Bearer ${env:SOCIALYFY_API_KEY}" } } } }
+  "headers": { "Authorization": "Bearer YOUR_API_KEY" } } } }
 ```
 
 ### Codex
@@ -77,13 +77,13 @@ gemini extensions install https://github.com/Fealty-Technologies-Pvt-Ltd/Socialy
 {
   "inputs": [{ "id": "socialyfy-key", "type": "promptString", "description": "Socialyfy API key", "password": true }],
   "servers": { "socialyfy": { "type": "http", "url": "https://console.socialyfy.com/mcp",
-    "headers": { "Authorization": "Bearer ${input:socialyfy-key}" } } }
+    "headers": { "Authorization": "Bearer YOUR_API_KEY" } } }
 }
 ```
 
 ### Hermes Agent
 
-`~/.hermes/config.yaml` (put `SOCIALYFY_API_KEY=sfk_…` in `~/.hermes/.env`),
+`~/.hermes/config.yaml` (replace YOUR_API_KEY with your key),
 then `/reload mcp`:
 
 ```yaml
@@ -91,7 +91,7 @@ mcp_servers:
   socialyfy:
     url: "https://console.socialyfy.com/mcp"
     headers:
-      Authorization: "Bearer ${SOCIALYFY_API_KEY}"
+      Authorization: "Bearer YOUR_API_KEY"
 ```
 
 ### OpenClaw
@@ -103,7 +103,7 @@ Add the server to your OpenClaw config, and optionally copy
 { mcp: { servers: { socialyfy: {
   url: "https://console.socialyfy.com/mcp",
   transport: "streamable-http",
-  headers: { Authorization: "Bearer ${SOCIALYFY_API_KEY}" },
+  headers: { Authorization: "Bearer YOUR_API_KEY" },
 } } } }
 ```
 
