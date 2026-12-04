@@ -5,6 +5,7 @@
   "author": {
     "name": "Socialyfy"
   },
+  "logo": ".cursor-plugin/icon.png",
   "homepage": "https://socialyfy.com/console/docs/",
   "keywords": [
     "agents",
