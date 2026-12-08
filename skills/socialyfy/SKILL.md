@@ -27,6 +27,18 @@ kept short on purpose.
   post, a file, an asset or a reply, and don't ask the user to paste one into
   the chat. Connect links and partner
   connect links are private: give them only to the person who will use them.
+- **Uploading a file depends on where you run.** With a shell and the file on
+  disk (Claude Code, Cursor, Codex, Gemini CLI): `create_media_upload`, then
+  `curl -X PUT -H 'Content-Type: <type>' --data-binary @<file> <upload_url>`.
+  In a chat app where you only see the picture, or when that PUT fails: give
+  the user the `upload_url` as a link (no sign-in, one use, a few minutes),
+  then call `wait_for_upload` so you continue as soon as it arrives.
+- **Look things up instead of asking.** Account ids, posts, media, limits and
+  the balance all have a tool. Ask the user only for text, choices and the yes.
+- **Present actions as buttons.** One bold link per action with a verb, such as
+  **[Upload your photo →](url)** or **[Connect Instagram →](url)**, never a bare
+  URL. Before a publish, show a short preview (accounts, text, media, time,
+  price from `check_post`) and ask for the yes.
 - **Never pay for the user.** On `insufficient_credits`, send them to the
   Console's top-up.
 
