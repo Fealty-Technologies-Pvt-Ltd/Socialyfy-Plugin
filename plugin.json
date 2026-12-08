@@ -95,7 +95,7 @@
         "commerce": false
       },
       "publication": {
-        "release_notes": "0.3.1: review test cases added; update_automation marked open-world; server instructions carry no pricing text; OAuth state returned unchanged."
+        "release_notes": "First ChatGPT release: connect Instagram, Facebook, Threads, X and LinkedIn; check, publish and schedule posts; see results and reply to comments. Socialyfy always asks before it posts, replies or deletes."
       }
     }
   },
