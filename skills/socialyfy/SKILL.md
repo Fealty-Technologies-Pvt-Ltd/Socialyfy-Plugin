@@ -1,7 +1,7 @@
 ---
 name: socialyfy
-description: Socialyfy is a social media management tool for small businesses, marketers and agencies: it publishes, schedules and manages posts on Instagram, Facebook, Threads, X and LinkedIn. Use when the user wants to connect social accounts, check a post against each platform's rules, publish now or schedule for later, change or cancel scheduled posts, upload photos and videos, see how posts performed, read and reply to comments, set fixed-text comment auto-replies, or keep brand files such as logos and notes. Always show the exact text and accounts and ask before publishing, replying or deleting.
-homepage: https://console.socialyfy.com
+description: Use when the user wants to connect social accounts, post, schedule, delete, measure or recap social media posts, answer comments, or set up client workspaces (partners) through the Socialyfy MCP tools.
+homepage: https://socialyfy.com
 ---
 
 # Working with Socialyfy
