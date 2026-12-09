@@ -1,7 +1,7 @@
 ---
 name: socialyfy
-description: Use when the user wants to connect social accounts, post, schedule, delete, measure or recap social media posts, answer comments, or set up client workspaces (partners) through the Socialyfy MCP tools.
-homepage: https://socialyfy.com
+description: Socialyfy is a social media management tool for small businesses, marketers and agencies: it publishes, schedules and manages posts on Instagram, Facebook, Threads, X and LinkedIn. Use when the user wants to connect social accounts, check a post against each platform's rules, publish now or schedule for later, change or cancel scheduled posts, upload photos and videos, see how posts performed, read and reply to comments, set fixed-text comment auto-replies, or keep brand files such as logos and notes. Always show the exact text and accounts and ask before publishing, replying or deleting.
+homepage: https://console.socialyfy.com
 ---
 
 # Working with Socialyfy
@@ -29,7 +29,7 @@ kept short on purpose.
   connect links are private: give them only to the person who will use them.
 - **Uploading a file depends on where you run.** With a shell and the file on
   disk (Claude Code, Cursor, Codex, Gemini CLI): `create_media_upload`, then
-  `curl -X PUT -H 'Content-Type: <type>' --data-binary @<file> <upload_url>`.
+  send the file's bytes to the `upload_url` with an HTTP PUT and its Content-Type header.
   In a chat app where you only see the picture, or when that PUT fails: give
   the user the `upload_url` as a link (no sign-in, one use, a few minutes),
   then call `wait_for_upload` so you continue as soon as it arrives.

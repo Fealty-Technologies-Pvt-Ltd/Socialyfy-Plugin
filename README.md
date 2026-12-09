@@ -12,7 +12,7 @@ https://console.socialyfy.com/mcp
 ```
 
 Nothing runs on your machine, and this repository holds no code: just the
-plugin files for each app, one skill and a few commands.
+plugin files for each app, and one skill.
 
 ## Before you start
 
@@ -25,7 +25,7 @@ plugin files for each app, one skill and a few commands.
 
 ## Install
 
-### Claude Code (plugin: server + skill + commands)
+### Claude Code (plugin: server + skill)
 
 ```text
 /plugin marketplace add Fealty-Technologies-Pvt-Ltd/Socialyfy-Plugin
@@ -147,7 +147,6 @@ flows straight from the server.
 | `gemini-extension.json` | Gemini CLI |
 | `server.json` | the [MCP Registry](https://registry.modelcontextprotocol.io) listing |
 | `skills/socialyfy/SKILL.md` | every app that loads skills (also OpenClaw / ClawHub) |
-| `commands/` | Claude Code and Cursor |
 | `SECURITY.md` | how to report a vulnerability |
 
 ## Support, privacy and terms
