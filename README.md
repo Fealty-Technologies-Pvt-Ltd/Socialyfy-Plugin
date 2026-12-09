@@ -63,12 +63,6 @@ Or the server alone:
 codex mcp add socialyfy --url https://console.socialyfy.com/mcp
 ```
 
-### Gemini CLI (extension: server + skill)
-
-```bash
-gemini extensions install https://github.com/Fealty-Technologies-Pvt-Ltd/Socialyfy-Plugin
-```
-
 ### VS Code (GitHub Copilot)
 
 `.vscode/mcp.json`:
@@ -142,9 +136,6 @@ flows straight from the server.
 | File | Used by |
 |---|---|
 | `.claude-plugin/`, `.mcp.json` | Claude Code |
-| `.cursor-plugin/plugin.json`, `mcp.json` | Cursor |
-| `plugin.json`, `mcp.json` | Codex and other [Agent Plugins](https://agent-plugins.org) apps |
-| `gemini-extension.json` | Gemini CLI |
 | `server.json` | the [MCP Registry](https://registry.modelcontextprotocol.io) listing |
 | `skills/socialyfy/SKILL.md` | every app that loads skills (also OpenClaw / ClawHub) |
 | `SECURITY.md` | how to report a vulnerability |
