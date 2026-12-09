@@ -118,9 +118,7 @@ Most apps take a remote MCP server as an address and a header:
 - "Reply to new comments that ask for the price, after I approve the text."
 - Partners: "Set up a workspace for my client Acme and give me their connect link."
 
-Commands (Claude Code, Cursor): `/socialyfy:onboard`, `setup`, `connect`,
-`post`, `status`, `recap`, `partner`. Apps that support MCP prompts get the same
-flows straight from the server.
+Apps that support MCP prompts get the onboarding, setup, connect, post, status, recap and partner flows straight from the server.
 
 ## Good to know
 
